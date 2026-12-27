@@ -14,6 +14,7 @@
    "company": "Praxis Precision Medicines",
    "application": "NDA 221226",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-12-14",
@@ -42,6 +43,7 @@
    "company": "Eagle Pharmaceuticals",
    "application": "NDA 220045",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-04-13",
@@ -77,6 +79,7 @@
    "company": "Zydus Therapeutics",
    "application": "NDA 220668",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-11-25",
@@ -101,6 +104,7 @@
    "company": "Cipla",
    "application": "NDA 210168",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-03-22",
@@ -147,6 +151,7 @@
    "company": "Capricor",
    "application": "BLA 125842",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-07-09",
@@ -186,6 +191,7 @@
    "company": "Summit Therapeutics",
    "application": "BLA 761524",
    "approved_on": null,
+   "program_slug": "ivonescimab-ak112-harmoni2",
    "letters": [
     {
      "date": "2026-11-13",
@@ -218,6 +224,7 @@
    "company": "Cristcot HCA",
    "application": "NDA 220054",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-10-19",
@@ -250,6 +257,7 @@
    "company": "Seikagaku",
    "application": "BLA 761393",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-03-11",
@@ -285,6 +293,7 @@
    "company": "Xspray Pharma",
    "application": "NDA 216195",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-07-25",
@@ -335,6 +344,7 @@
    "company": "SamChunDang Pharm",
    "application": "BLA 761494",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-08-18",
@@ -359,6 +369,7 @@
    "company": "ITM Solucin",
    "application": "NDA 218705",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-08-07",
@@ -383,6 +394,7 @@
    "company": "Fresenius Kabi",
    "application": "NDA 220381",
    "approved_on": "2026-07-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-07-29",
@@ -407,6 +419,7 @@
    "company": "Apiject Systems",
    "application": "NDA 219107",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-07-21",
@@ -431,6 +444,7 @@
    "company": "Elevar Therapeutics",
    "application": "NDA 216586",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-05-16",
@@ -481,6 +495,7 @@
    "company": "Jiangsu Hengrui Pharmaceuticals",
    "application": "BLA 761308",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-05-16",
@@ -531,6 +546,7 @@
    "company": "Ascelia Pharma",
    "application": "NDA 220544",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-07-02",
@@ -559,6 +575,7 @@
    "company": "Ipsen Biopharm",
    "application": "BLA 761311",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-09-29",
@@ -594,6 +611,7 @@
    "company": "Unicycive Therapeutics",
    "application": "NDA 218607",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-06-27",
@@ -629,6 +647,7 @@
    "company": "Swedish Orphan Biovitrum",
    "application": "BLA 761438",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-06-26",
@@ -653,6 +672,7 @@
    "company": "Evergreen Theragnostics",
    "application": "NDA 216900",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-06-26",
@@ -677,6 +697,7 @@
    "company": "Tanvex BioPharma",
    "application": "BLA 761266",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-01-03",
@@ -712,6 +733,7 @@
    "company": "Achieve Life Sciences",
    "application": "NDA 218995",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-06-20",
@@ -736,6 +758,7 @@
    "company": "Avyxa Holdings",
    "application": "NDA 220748",
    "approved_on": "2026-10-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-06-17",
@@ -760,6 +783,7 @@
    "company": "Tris Pharma",
    "application": "NDA 220138",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-06-15",
@@ -784,6 +808,7 @@
    "company": "Bridge Regulatory Affairs",
    "application": "NDA 218600",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-10-21",
@@ -819,6 +844,7 @@
    "company": "Xspray Pharma",
    "application": "NDA 217644",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-06-04",
@@ -847,6 +873,7 @@
    "company": "Cingulate Therapeutics",
    "application": "NDA 220283",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-05-29",
@@ -871,6 +898,7 @@
    "company": "Ocuvex Therapeutics",
    "application": "NDA 217363",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-05-15",
@@ -895,6 +923,7 @@
    "company": "Grace Therapeutics",
    "application": "NDA 220304",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-04-23",
@@ -919,6 +948,7 @@
    "company": "AbbVie",
    "application": "BLA 761459",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-04-22",
@@ -943,6 +973,7 @@
    "company": "Telix Pharmaceuticals",
    "application": "BLA 761401",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-04-10",
@@ -971,6 +1002,7 @@
    "company": "Replimune",
    "application": "BLA 125827",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-07-21",
@@ -1010,6 +1042,7 @@
    "company": "Aldeyra Therapeutics",
    "application": "NDA 216442",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-04-02",
@@ -1049,6 +1082,7 @@
    "company": "Rosemont Pharmaceuticals Holdings",
    "application": "NDA 220140",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-03-05",
@@ -1073,6 +1107,7 @@
    "company": "Ferring Pharmaceuticals",
    "application": "BLA 761253",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-02-27",
@@ -1097,6 +1132,7 @@
    "company": "Fresenius Kabi",
    "application": "NDA 214610",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-12-11",
@@ -1132,6 +1168,7 @@
    "company": "Fresenius Kabi",
    "application": "NDA 215818",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-04-25",
@@ -1171,6 +1208,7 @@
    "company": "Amphastar Pharmaceuticals",
    "application": "BLA 761403",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-02-26",
@@ -1199,6 +1237,7 @@
    "company": "Disc Medicine",
    "application": "NDA 220707",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-02-13",
@@ -1223,6 +1262,7 @@
    "company": "Regenxbio",
    "application": "BLA 125840",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-02-07",
@@ -1251,6 +1291,7 @@
    "company": "Aquestive Therapeutics",
    "application": "NDA 219870",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-01-30",
@@ -1279,6 +1320,7 @@
    "company": "Corcept Therapeutics",
    "application": "NDA 219398",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2026-01-28",
@@ -1311,6 +1353,7 @@
    "company": "Pierre Fabre Pharmaceuticals",
    "application": "BLA 125745",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-01-15",
@@ -1350,6 +1393,7 @@
    "company": "Dr. Reddy’s Laboratories",
    "application": "BLA 761471",
    "approved_on": "2026-12-04",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-12-30",
@@ -1374,6 +1418,7 @@
    "company": "Outlook Therapeutics",
    "application": "BLA 761320",
    "approved_on": "2026-07-24",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-08-27",
@@ -1409,6 +1454,7 @@
    "company": "Genzyme",
    "application": "NDA 219624",
    "approved_on": null,
+   "program_slug": "tolebrutinib-hercules-ms",
    "letters": [
     {
      "date": "2025-12-23",
@@ -1441,6 +1487,7 @@
    "company": "MedicaSafe",
    "application": "NDA 220184",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-12-22",
@@ -1465,6 +1512,7 @@
    "company": "InfoRLife",
    "application": "NDA 215783",
    "approved_on": "2026-11-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-12-17",
@@ -1489,6 +1537,7 @@
    "company": "GlaxoSmithKline",
    "application": "BLA 761458",
    "approved_on": "2025-12-16",
+   "program_slug": "depemokimab-swift1-il5",
    "letters": [
     {
      "date": "2025-12-16",
@@ -1517,6 +1566,7 @@
    "company": "LIB Therapeutics",
    "application": "BLA 761427",
    "approved_on": "2025-12-12",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-12-12",
@@ -1545,6 +1595,7 @@
    "company": "Sandoz",
    "application": "BLA 761271",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-12-05",
@@ -1580,6 +1631,7 @@
    "company": "Alvotech",
    "application": "BLA 761461",
    "approved_on": "2026-12-04",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-11-26",
@@ -1604,6 +1656,7 @@
    "company": "Alvotech",
    "application": "BLA 761435",
    "approved_on": "2026-12-03",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-11-24",
@@ -1628,6 +1681,7 @@
    "company": "Accord Healthcare",
    "application": "NDA 216987",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-05-10",
@@ -1663,6 +1717,7 @@
    "company": "Biohaven Therapeutics",
    "application": "NDA 210862",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-11-04",
@@ -1691,6 +1746,7 @@
    "company": "Alvotech",
    "application": "BLA 761462",
    "approved_on": "2026-12-04",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-10-31",
@@ -1715,6 +1771,7 @@
    "company": "GlaxoSmithKline",
    "application": "BLA 761440",
    "approved_on": "2025-10-23",
+   "program_slug": "belantamab-mafodotin-dreamm7",
    "letters": [
     {
      "date": "2025-10-23",
@@ -1743,6 +1800,7 @@
    "company": "Shanghai Auzone Biological Technology",
    "application": "NDA 219846",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-10-23",
@@ -1771,6 +1829,7 @@
    "company": "Sydnexis",
    "application": "NDA 219694",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-10-22",
@@ -1799,6 +1858,7 @@
    "company": "NeuroDerm",
    "application": "NDA 218317",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-05-24",
@@ -1842,6 +1902,7 @@
    "company": "Dr. Reddy’s Laboratories",
    "application": "BLA 761376",
    "approved_on": "2026-07-31",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-04-19",
@@ -1877,6 +1938,7 @@
    "company": "AstraZeneca Pharmaceuticals",
    "application": "BLA 761451",
    "approved_on": "2026-04-24",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-10-10",
@@ -1901,6 +1963,7 @@
    "company": "Sentynl Therapeutics",
    "application": "NDA 211241",
    "approved_on": "2026-01-12",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-09-30",
@@ -1925,6 +1988,7 @@
    "company": "Biogen",
    "application": "NDA 209531",
    "approved_on": "2016-12-23",
+   "program_slug": "nusinersen-spinraza",
    "letters": [
     {
      "date": "2025-09-22",
@@ -1953,6 +2017,7 @@
    "company": "Scholar Rock",
    "application": "BLA 761463",
    "approved_on": "2026-09-11",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-09-22",
@@ -1977,6 +2042,7 @@
    "company": "Saol International Development",
    "application": "NDA 218679",
    "approved_on": "2026-12-11",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-08-27",
@@ -2005,6 +2071,7 @@
    "company": "Vyluma",
    "application": "NDA 217711",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-08-27",
@@ -2037,6 +2104,7 @@
    "company": "PTC Therapeutics",
    "application": "NDA 220049",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-08-18",
@@ -2069,6 +2137,7 @@
    "company": "Immedica Pharma",
    "application": "BLA 761211",
    "approved_on": "2026-02-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-08-06",
@@ -2097,6 +2166,7 @@
    "company": "Accord BioPharma",
    "application": "BLA 761147",
    "approved_on": "2026-05-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-04-05",
@@ -2143,6 +2213,7 @@
    "company": "Teva Pharmaceuticals",
    "application": "BLA 761385",
    "approved_on": "2026-03-27",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-07-30",
@@ -2167,6 +2238,7 @@
    "company": "Regeneron Pharmaceuticals",
    "application": "BLA 761303",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-03-22",
@@ -2213,6 +2285,7 @@
    "company": "Conjupro Biotherapeutics",
    "application": "NDA 218923",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-10-10",
@@ -2256,6 +2329,7 @@
    "company": "Avet Pharmaceuticals (Heritage)",
    "application": "NDA 205508",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-07-28",
@@ -2284,6 +2358,7 @@
    "company": "Ultragenyx Pharmaceutical",
    "application": "BLA 125845",
    "approved_on": "2026-09-17",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-07-07",
@@ -2308,6 +2383,7 @@
    "company": "Accord BioPharma",
    "application": "BLA 761027",
    "approved_on": "2026-01-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-06-26",
@@ -2332,6 +2408,7 @@
    "company": "Sun Pharmaceutical Industries",
    "application": "NDA 215644",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-10-25",
@@ -2367,6 +2444,7 @@
    "company": "ResQ Pharma",
    "application": "NDA 217382",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-06-02",
@@ -2395,6 +2473,7 @@
    "company": "Chemo Research",
    "application": "NDA 219029",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-05-29",
@@ -2419,6 +2498,7 @@
    "company": "Stealth BioTherapeutics",
    "application": "NDA 215244",
    "approved_on": "2025-09-19",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-05-15",
@@ -2451,6 +2531,7 @@
    "company": "Telix Pharmaceuticals",
    "application": "NDA 218592",
    "approved_on": "2026-09-11",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-04-25",
@@ -2479,6 +2560,7 @@
    "company": "University of California San Francisco",
    "application": "NDA 218353",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-04-25",
@@ -2507,6 +2589,7 @@
    "company": "Amneal EU",
    "application": "NDA 218345",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-07-01",
@@ -2546,6 +2629,7 @@
    "company": "Milestone Pharmaceuticals",
    "application": "NDA 218571",
    "approved_on": "2025-12-12",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-03-27",
@@ -2570,6 +2654,7 @@
    "company": "Celltrion",
    "application": "BLA 761377",
    "approved_on": "2025-10-02",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-06-27",
@@ -2605,6 +2690,7 @@
    "company": "Accord BioPharma",
    "application": "BLA 761424",
    "approved_on": "2025-10-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-03-13",
@@ -2629,6 +2715,7 @@
    "company": "Laurus Generics",
    "application": "NDA 217719",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-03-10",
@@ -2653,6 +2740,7 @@
    "company": "SFJ Pharmaceuticals",
    "application": "BLA 761290",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-01-31",
@@ -2677,6 +2765,7 @@
    "company": "Hospira",
    "application": "NDA 219112",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-01-17",
@@ -2701,6 +2790,7 @@
    "company": "OWP Pharmaceuticals",
    "application": "NDA 218879",
    "approved_on": "2025-09-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2025-01-03",
@@ -2725,6 +2815,7 @@
    "company": "Lexicon Pharmaceuticals",
    "application": "NDA 210934",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-12-20",
@@ -2753,6 +2844,7 @@
    "company": "Zealand Pharma",
    "application": "NDA 218828",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-12-19",
@@ -2789,6 +2881,7 @@
    "company": "Janssen Biotech",
    "application": "BLA 761433",
    "approved_on": "2025-12-17",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-12-13",
@@ -2813,6 +2906,7 @@
    "company": "Meitheal Pharmaceuticals",
    "application": "NDA 212271",
    "approved_on": "2025-10-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-12-11",
@@ -2837,6 +2931,7 @@
    "company": "Accord Healthcare",
    "application": "NDA 218762",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-04-17",
@@ -2872,6 +2967,7 @@
    "company": "Applied Therapeutics",
    "application": "NDA 219195",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-11-27",
@@ -2900,6 +2996,7 @@
    "company": "Astellas Pharma",
    "application": "NDA 217225",
    "approved_on": "2023-08-04",
+   "program_slug": "izervay-avacincaptad-gather1",
    "letters": [
     {
      "date": "2024-11-15",
@@ -2924,6 +3021,7 @@
    "company": "Lupin",
    "application": "BLA 761212",
    "approved_on": "2025-11-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-11-14",
@@ -2948,6 +3046,7 @@
    "company": "Azurity Pharmaceuticals",
    "application": "NDA 219122",
    "approved_on": "2025-01-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-11-04",
@@ -2972,6 +3071,7 @@
    "company": "Hikma Pharmaceuticals",
    "application": "NDA 219045",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-10-21",
@@ -3000,6 +3100,7 @@
    "company": "Zealand Pharma",
    "application": "NDA 217724",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-10-08",
@@ -3024,6 +3125,7 @@
    "company": "CSL Behring",
    "application": "BLA 761367",
    "approved_on": "2025-06-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-10-07",
@@ -3052,6 +3154,7 @@
    "company": "Celltrion",
    "application": "BLA 761338",
    "approved_on": "2024-12-17",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-09-30",
@@ -3076,6 +3179,7 @@
    "company": "Regeneron Pharmaceuticals",
    "application": "BLA 761400",
    "approved_on": "2025-07-02",
+   "program_slug": "linvoseltamab-lynozyfic-linker",
    "letters": [
     {
      "date": "2024-08-20",
@@ -3100,6 +3204,7 @@
    "company": "Scienture",
    "application": "NDA 218772",
    "approved_on": "2025-03-13",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-08-19",
@@ -3124,6 +3229,7 @@
    "company": "Antares Pharma",
    "application": "NDA 218026",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-08-16",
@@ -3148,6 +3254,7 @@
    "company": "Lykos Therapeutics",
    "application": "NDA 215455",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-08-08",
@@ -3180,6 +3287,7 @@
    "company": "RB Health",
    "application": "NDA 217338",
    "approved_on": "2025-12-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-07-26",
@@ -3208,6 +3316,7 @@
    "company": "Orexo",
    "application": "NDA 217433",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-07-15",
@@ -3232,6 +3341,7 @@
    "company": "MEDRx",
    "application": "NDA 215029",
    "approved_on": "2025-09-24",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-07-11",
@@ -3256,6 +3366,7 @@
    "company": "Novo Nordisk",
    "application": "BLA 761326",
    "approved_on": "2026-03-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-07-10",
@@ -3288,6 +3399,7 @@
    "company": "Daiichi Sankyo",
    "application": "BLA 761366",
    "approved_on": null,
+   "program_slug": "patritumab-deruxtecan-herthena",
    "letters": [
     {
      "date": "2024-06-26",
@@ -3312,6 +3424,7 @@
    "company": "AbbVie",
    "application": "NDA 216962",
    "approved_on": "2024-10-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-03-17",
@@ -3355,6 +3468,7 @@
    "company": "Rocket Pharmaceuticals",
    "application": "BLA 125806",
    "approved_on": "2026-03-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-06-14",
@@ -3379,6 +3493,7 @@
    "company": "Nanocopoeia",
    "application": "NDA 217379",
    "approved_on": "2026-05-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-06-14",
@@ -3411,6 +3526,7 @@
    "company": "Bayer HealthCare",
    "application": "NDA 218506",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-06-13",
@@ -3435,6 +3551,7 @@
    "company": "XTM Consulting",
    "application": "NDA 218698",
    "approved_on": "2025-08-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-06-12",
@@ -3459,6 +3576,7 @@
    "company": "Xbrane Biopharma",
    "application": "BLA 761187",
    "approved_on": "2026-10-27",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-04-19",
@@ -3483,6 +3601,7 @@
    "company": "Abeona Therapeutics",
    "application": "BLA 125807",
    "approved_on": "2025-04-28",
+   "program_slug": "zevaskyn-prademagene",
    "letters": [
     {
      "date": "2024-04-16",
@@ -3511,6 +3630,7 @@
    "company": "Gan & Lee Pharmaceuticals",
    "application": "BLA 761356",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-04-12",
@@ -3535,6 +3655,7 @@
    "company": "Fidelity BioPharma",
    "application": "NDA 216190",
    "approved_on": "2024-12-12",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-03-29",
@@ -3559,6 +3680,7 @@
    "company": "Baxter Healthcare",
    "application": "NDA 218224",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-03-29",
@@ -3583,6 +3705,7 @@
    "company": "Gan & Lee Pharmaceuticals",
    "application": "BLA 761357",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-03-26",
@@ -3607,6 +3730,7 @@
    "company": "Mapi Pharma",
    "application": "NDA 218223",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-03-08",
@@ -3647,6 +3771,7 @@
    "company": "Accord Healthcare",
    "application": "NDA 215749",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-03-07",
@@ -3671,6 +3796,7 @@
    "company": "Minerva Neurosciences",
    "application": "NDA 217002",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-02-26",
@@ -3699,6 +3825,7 @@
    "company": "Venatorx Pharmaceuticals",
    "application": "NDA 217556",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-02-22",
@@ -3723,6 +3850,7 @@
    "company": "Xeris Pharmaceuticals",
    "application": "NDA 212097",
    "approved_on": "2019-09-10",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-02-09",
@@ -3751,6 +3879,7 @@
    "company": "Accord Healthcare",
    "application": "NDA 218470",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-01-30",
@@ -3775,6 +3904,7 @@
    "company": "Defender Pharmaceuticals",
    "application": "NDA 214315",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-01-25",
@@ -3803,6 +3933,7 @@
    "company": "AFT Pharmaceuticals",
    "application": "NDA 218528",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-01-25",
@@ -3827,6 +3958,7 @@
    "company": "Hikma Pharmaceuticals",
    "application": "NDA 218258",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-01-23",
@@ -3867,6 +3999,7 @@
    "company": "Akeso Biopharma",
    "application": "BLA 761258",
    "approved_on": "2025-04-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-01-19",
@@ -3899,6 +4032,7 @@
    "company": "BendaRx",
    "application": "NDA 215291",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-01-17",
@@ -3923,6 +4057,7 @@
    "company": "SQ Innovation",
    "application": "NDA 217294",
    "approved_on": "2025-10-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2024-01-12",
@@ -3951,6 +4086,7 @@
    "company": "Astellas Pharma",
    "application": "BLA 761365",
    "approved_on": "2024-10-18",
+   "program_slug": "zolbetuximab-vyloy-spotlight",
    "letters": [
     {
      "date": "2024-01-04",
@@ -3975,6 +4111,7 @@
    "company": "CooperSurgical",
    "application": "NDA 018680",
    "approved_on": "1984-11-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-12-18",
@@ -3999,6 +4136,7 @@
    "company": "Checkpoint Therapeutics",
    "application": "BLA 761297",
    "approved_on": "2024-12-13",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-12-15",
@@ -4027,6 +4165,7 @@
    "company": "Alvotech",
    "application": "BLA 761343",
    "approved_on": "2024-04-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-10-11",
@@ -4051,6 +4190,7 @@
    "company": "Eli Lilly",
    "application": "BLA 761306",
    "approved_on": "2024-09-13",
+   "program_slug": "lebrikizumab-ebglyss-advocate1",
    "letters": [
     {
      "date": "2023-09-28",
@@ -4079,6 +4219,7 @@
    "company": "Botanix SB",
    "application": "NDA 217347",
    "approved_on": "2024-06-18",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-09-22",
@@ -4107,6 +4248,7 @@
    "company": "ARS Pharmaceuticals",
    "application": "NDA 214697",
    "approved_on": "2024-08-09",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-09-19",
@@ -4135,6 +4277,7 @@
    "company": "Mesoblast",
    "application": "BLA 125706",
    "approved_on": "2024-12-18",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-08-01",
@@ -4167,6 +4310,7 @@
    "company": "Shilpa Medicare",
    "application": "NDA 212782",
    "approved_on": "2024-08-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-03-10",
@@ -4218,6 +4362,7 @@
    "company": "Citius Pharmaceuticals",
    "application": "BLA 761312",
    "approved_on": "2024-08-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-07-28",
@@ -4242,6 +4387,7 @@
    "company": "Laboratorios Farmacéuticos ROVI",
    "application": "NDA 214835",
    "approved_on": "2024-03-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-09-24",
@@ -4308,6 +4454,7 @@
    "company": "Impax Laboratories",
    "application": "NDA 217186",
    "approved_on": "2024-08-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-06-30",
@@ -4336,6 +4483,7 @@
    "company": "Alvotech",
    "application": "BLA 761299",
    "approved_on": "2024-02-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-12-20",
@@ -4371,6 +4519,7 @@
    "company": "Regeneron Pharmaceuticals",
    "application": "BLA 761355",
    "approved_on": "2023-08-18",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-06-27",
@@ -4399,6 +4548,7 @@
    "company": "Fresenius Kabi",
    "application": "BLA 761275",
    "approved_on": "2024-03-05",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-05-31",
@@ -4423,6 +4573,7 @@
    "company": "AOP Orphan Pharmaceuticals",
    "application": "NDA 217202",
    "approved_on": "2024-11-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-05-31",
@@ -4447,6 +4598,7 @@
    "company": "Galephar Pharmaceutical Research",
    "application": "NDA 215040",
    "approved_on": "2024-02-13",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-05-05",
@@ -4475,6 +4627,7 @@
    "company": "Ascendis Pharma Bone Diseases",
    "application": "NDA 216490",
    "approved_on": "2024-08-09",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-04-28",
@@ -4511,6 +4664,7 @@
    "company": "Novo Nordisk",
    "application": "BLA 761315",
    "approved_on": "2024-12-20",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-04-24",
@@ -4543,6 +4697,7 @@
    "company": "Hugel",
    "application": "BLA 761225",
    "approved_on": "2024-02-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-03-31",
@@ -4578,6 +4733,7 @@
    "company": "Eli Lilly",
    "application": "BLA 761279",
    "approved_on": "2023-10-26",
+   "program_slug": "mirikizumab-omvoh",
    "letters": [
     {
      "date": "2023-03-30",
@@ -4602,6 +4758,7 @@
    "company": "Zydus Worldwide DMCC",
    "application": "NDA 211566",
    "approved_on": "2023-10-18",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-03-03",
@@ -4626,6 +4783,7 @@
    "company": "Tanvex BioPharma",
    "application": "BLA 761126",
    "approved_on": "2024-06-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-09-24",
@@ -4688,6 +4846,7 @@
    "company": "Phathom Pharmaceuticals",
    "application": "NDA 215151",
    "approved_on": "2023-11-01",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-02-07",
@@ -4712,6 +4871,7 @@
    "company": "StemCyte",
    "application": "BLA 125764",
    "approved_on": "2024-11-20",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-01-20",
@@ -4740,6 +4900,7 @@
    "company": "Eli Lilly",
    "application": "BLA 761248",
    "approved_on": "2024-07-02",
+   "program_slug": "donanemab-kisunla",
    "letters": [
     {
      "date": "2023-01-18",
@@ -4764,6 +4925,7 @@
    "company": "Almatica Pharma",
    "application": "NDA 215721",
    "approved_on": "2023-05-09",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-01-13",
@@ -4788,6 +4950,7 @@
    "company": "Mylan Pharmaceuticals",
    "application": "NDA 204311",
    "approved_on": "2023-12-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-08-06",
@@ -4823,6 +4986,7 @@
    "company": "Liqmeds Worldwide",
    "application": "NDA 216482",
    "approved_on": "2024-05-01",
+   "program_slug": null,
    "letters": [
     {
      "date": "2023-01-06",
@@ -4847,6 +5011,7 @@
    "company": "Ipsen Biopharmaceuticals",
    "application": "NDA 215559",
    "approved_on": "2023-08-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-12-23",
@@ -4879,6 +5044,7 @@
    "company": "Celltrion",
    "application": "BLA 761219",
    "approved_on": "2023-05-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-11-24",
@@ -4914,6 +5080,7 @@
    "company": "Spes Pharmaceuticals",
    "application": "NDA 216686",
    "approved_on": "2023-08-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-10-19",
@@ -4938,6 +5105,7 @@
    "company": "CorMedix",
    "application": "NDA 214520",
    "approved_on": "2023-11-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-02-26",
@@ -4977,6 +5145,7 @@
    "company": "AFT Pharmaceuticals",
    "application": "NDA 215320",
    "approved_on": "2023-10-17",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-06-30",
@@ -5001,6 +5170,7 @@
    "company": "Acer Therapeutics",
    "application": "NDA 214860",
    "approved_on": "2022-12-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-06-15",
@@ -5025,6 +5195,7 @@
    "company": "Braintree Laboratories",
    "application": "NDA 215344",
    "approved_on": "2023-06-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-06-06",
@@ -5049,6 +5220,7 @@
    "company": "Verrica Pharmaceuticals",
    "application": "NDA 212905",
    "approved_on": "2023-07-21",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-07-13",
@@ -5107,6 +5279,7 @@
    "company": "UCB",
    "application": "BLA 761151",
    "approved_on": "2023-10-17",
+   "program_slug": "bimekizumab-bimzelx",
    "letters": [
     {
      "date": "2022-05-12",
@@ -5131,6 +5304,7 @@
    "company": "Coherus BioSciences",
    "application": "BLA 761240",
    "approved_on": "2023-10-27",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-04-29",
@@ -5163,6 +5337,7 @@
    "company": "CMP Development",
    "application": "NDA 214952",
    "approved_on": "2023-04-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-08-05",
@@ -5198,6 +5373,7 @@
    "company": "Dr. Reddy’s Laboratories",
    "application": "NDA 210852",
    "approved_on": "2023-06-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-07-24",
@@ -5277,6 +5453,7 @@
    "company": "Teva Neuroscience",
    "application": "NDA 213586",
    "approved_on": "2023-04-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-04-15",
@@ -5309,6 +5486,7 @@
    "company": "Shilpa Medicare",
    "application": "NDA 215179",
    "approved_on": "2023-05-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-06-24",
@@ -5352,6 +5530,7 @@
    "company": "Akebia Therapeutics",
    "application": "NDA 215192",
    "approved_on": "2024-03-27",
+   "program_slug": "vadadustat-vafseo-pro2tect",
    "letters": [
     {
      "date": "2022-03-29",
@@ -5376,6 +5555,7 @@
    "company": "Gilead Sciences",
    "application": "NDA 215973",
    "approved_on": "2022-12-22",
+   "program_slug": "lenacapavir-sunlenca-purpose1",
    "letters": [
     {
      "date": "2022-02-28",
@@ -5400,6 +5580,7 @@
    "company": "Gilead Sciences",
    "application": "NDA 215974",
    "approved_on": "2022-12-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-02-28",
@@ -5424,6 +5605,7 @@
    "company": "Amryt Pharmaceuticals",
    "application": "NDA 215064",
    "approved_on": "2023-12-18",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-02-26",
@@ -5452,6 +5634,7 @@
    "company": "Green Cross",
    "application": "BLA 125743",
    "approved_on": "2023-12-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-02-25",
@@ -5476,6 +5659,7 @@
    "company": "Mallinckrodt Pharmaceuticals Ireland",
    "application": "NDA 022231",
    "approved_on": "2022-09-14",
+   "program_slug": null,
    "letters": [
     {
      "date": "2009-11-04",
@@ -5538,6 +5722,7 @@
    "company": "Shandong Luye Pharmaceutical",
    "application": "NDA 212849",
    "approved_on": "2023-01-13",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-01-28",
@@ -5593,6 +5778,7 @@
    "company": "Pfizer Ireland Pharmaceuticals",
    "application": "BLA 761184",
    "approved_on": "2023-06-27",
+   "program_slug": null,
    "letters": [
     {
      "date": "2022-01-21",
@@ -5621,6 +5807,7 @@
    "company": "Therakind",
    "application": "NDA 212479",
    "approved_on": "2022-11-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-12-22",
@@ -5649,6 +5836,7 @@
    "company": "Eli Lilly",
    "application": "BLA 761215",
    "approved_on": "2021-12-17",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-12-17",
@@ -5673,6 +5861,7 @@
    "company": "Takeda Pharmaceuticals",
    "application": "NDA 213976",
    "approved_on": "2024-02-09",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-12-17",
@@ -5701,6 +5890,7 @@
    "company": "Braeburn",
    "application": "NDA 210136",
    "approved_on": "2023-05-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-01-19",
@@ -5763,6 +5953,7 @@
    "company": "Fennec Pharmaceuticals",
    "application": "NDA 212937",
    "approved_on": "2022-09-20",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-08-10",
@@ -5810,6 +6001,7 @@
    "company": "Bio-Thera Solutions",
    "application": "BLA 761198",
    "approved_on": "2023-12-06",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-11-19",
@@ -5838,6 +6030,7 @@
    "company": "Santen",
    "application": "NDA 215092",
    "approved_on": "2022-09-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-11-09",
@@ -5866,6 +6059,7 @@
    "company": "Eyenovia",
    "application": "NDA 215352",
    "approved_on": "2023-05-05",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-10-22",
@@ -5898,6 +6092,7 @@
    "company": "Marius Pharmaceuticals",
    "application": "NDA 213953",
    "approved_on": "2022-07-27",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-10-22",
@@ -5926,6 +6121,7 @@
    "company": "Omeros",
    "application": "BLA 761152",
    "approved_on": "2025-12-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-10-15",
@@ -5954,6 +6150,7 @@
    "company": "United Therapeutics",
    "application": "NDA 214324",
    "approved_on": "2022-05-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-10-15",
@@ -5978,6 +6175,7 @@
    "company": "Revance Therapeutics",
    "application": "BLA 761127",
    "approved_on": "2022-09-07",
+   "program_slug": "daxibotulinum-daxxify-sakura",
    "letters": [
     {
      "date": "2021-10-14",
@@ -6002,6 +6200,7 @@
    "company": "Polarean",
    "application": "NDA 214375",
    "approved_on": "2022-12-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-10-05",
@@ -6034,6 +6233,7 @@
    "company": "HQ Specialty Pharma",
    "application": "NDA 215212",
    "approved_on": "2023-07-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-09-14",
@@ -6062,6 +6262,7 @@
    "company": "Zhejiang Novus Pharmaceuticals",
    "application": "NDA 210274",
    "approved_on": "2023-01-20",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-06-15",
@@ -6108,6 +6309,7 @@
    "company": "CellTrans",
    "application": "BLA 125734",
    "approved_on": "2023-06-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-08-18",
@@ -6136,6 +6338,7 @@
    "company": "Kashiv BioSciences",
    "application": "BLA 761084",
    "approved_on": "2022-05-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-08-11",
@@ -6168,6 +6371,7 @@
    "company": "Spectrum Pharmaceuticals",
    "application": "BLA 761148",
    "approved_on": "2022-09-09",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-08-03",
@@ -6192,6 +6396,7 @@
    "company": "Kashiv BioSciences",
    "application": "BLA 761082",
    "approved_on": "2022-02-25",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-05-10",
@@ -6277,6 +6482,7 @@
    "company": "medac",
    "application": "NDA 214759",
    "approved_on": "2025-01-21",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-07-30",
@@ -6305,6 +6511,7 @@
    "company": "Ardelyx",
    "application": "NDA 213931",
    "approved_on": "2023-10-17",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-07-28",
@@ -6329,6 +6536,7 @@
    "company": "Iterum Therapeutics",
    "application": "NDA 213972",
    "approved_on": "2024-10-25",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-07-23",
@@ -6353,6 +6561,7 @@
    "company": "Provention Bio",
    "application": "BLA 761183",
    "approved_on": "2022-11-17",
+   "program_slug": "teplizumab-tzield",
    "letters": [
     {
      "date": "2021-07-02",
@@ -6385,6 +6594,7 @@
    "company": "Cyclomedica Australia",
    "application": "NDA 022335",
    "approved_on": "2023-09-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-06-25",
@@ -6421,6 +6631,7 @@
    "company": "MediWound",
    "application": "BLA 761192",
    "approved_on": "2022-12-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-06-25",
@@ -6457,6 +6668,7 @@
    "company": "Orphazyme",
    "application": "NDA 214927",
    "approved_on": "2024-09-20",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-06-17",
@@ -6481,6 +6693,7 @@
    "company": "Nevakar",
    "application": "NDA 214628",
    "approved_on": "2022-10-06",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-06-14",
@@ -6505,6 +6718,7 @@
    "company": "Azurity Pharmaceuticals",
    "application": "NDA 214273",
    "approved_on": "2022-07-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-05-28",
@@ -6529,6 +6743,7 @@
    "company": "Accord Healthcare",
    "application": "NDA 215000",
    "approved_on": "2022-05-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-04-30",
@@ -6553,6 +6768,7 @@
    "company": "Baxter Healthcare",
    "application": "NDA 213645",
    "approved_on": "2022-01-25",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-04-29",
@@ -6577,6 +6793,7 @@
    "company": "Chiesi",
    "application": "BLA 761161",
    "approved_on": "2023-05-09",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-04-27",
@@ -6605,6 +6822,7 @@
    "company": "LEO Pharma",
    "application": "BLA 761180",
    "approved_on": "2021-12-27",
+   "program_slug": "tralokinumab-adbry-ecztra1",
    "letters": [
     {
      "date": "2021-04-23",
@@ -6629,6 +6847,7 @@
    "company": "CMP Development",
    "application": "NDA 214439",
    "approved_on": "2022-02-24",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-04-22",
@@ -6653,6 +6872,7 @@
    "company": "PharmaEssentia",
    "application": "BLA 761166",
    "approved_on": "2021-11-12",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-03-12",
@@ -6681,6 +6901,7 @@
    "company": "CMP Development",
    "application": "NDA 214522",
    "approved_on": "2022-06-17",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-02-23",
@@ -6705,6 +6926,7 @@
    "company": "Novitium Pharma",
    "application": "NDA 214581",
    "approved_on": "2022-01-14",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-02-12",
@@ -6729,6 +6951,7 @@
    "company": "Azurity Pharmaceuticals",
    "application": "NDA 213593",
    "approved_on": "2022-08-30",
+   "program_slug": null,
    "letters": [
     {
      "date": "2021-01-28",
@@ -6757,6 +6980,7 @@
    "company": "Emory Partners",
    "application": "NDA 210526",
    "approved_on": "2021-11-04",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-07-25",
@@ -6796,6 +7020,7 @@
    "company": "HQ Specialty Pharma",
    "application": "NDA 211413",
    "approved_on": "2023-05-08",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-10-19",
@@ -6850,6 +7075,7 @@
    "company": "InnoPharma Licensing",
    "application": "NDA 206968",
    "approved_on": "2022-06-03",
+   "program_slug": null,
    "letters": [
     {
      "date": "2015-02-27",
@@ -6935,6 +7161,7 @@
    "company": "Novartis Pharmaceuticals",
    "application": "NDA 214012",
    "approved_on": "2021-12-22",
+   "program_slug": "inclisiran-leqvio",
    "letters": [
     {
      "date": "2020-12-18",
@@ -6959,6 +7186,7 @@
    "company": "scPharmaceuticals",
    "application": "NDA 209988",
    "approved_on": "2022-10-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-06-11",
@@ -7014,6 +7242,7 @@
    "company": "Genentech",
    "application": "NDA 214410",
    "approved_on": "2020-11-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-11-23",
@@ -7038,6 +7267,7 @@
    "company": "Adamis Pharmaceuticals",
    "application": "NDA 212854",
    "approved_on": "2021-10-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-11-22",
@@ -7089,6 +7319,7 @@
    "company": "Alkermes",
    "application": "NDA 213378",
    "approved_on": "2021-05-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-11-13",
@@ -7113,6 +7344,7 @@
    "company": "Bioverativ",
    "application": "BLA 761164",
    "approved_on": "2022-02-04",
+   "program_slug": "sutimlimab-enjaymo-cardinal",
    "letters": [
     {
      "date": "2020-11-13",
@@ -7137,6 +7369,7 @@
    "company": "Sanofi",
    "application": "NDA 214429",
    "approved_on": "2021-07-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-11-12",
@@ -7161,6 +7394,7 @@
    "company": "Supernus Pharmaceuticals",
    "application": "NDA 211964",
    "approved_on": "2021-04-02",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-11-06",
@@ -7185,6 +7419,7 @@
    "company": "AFT Pharmaceuticals",
    "application": "NDA 209471",
    "approved_on": "2023-03-01",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-12-22",
@@ -7236,6 +7471,7 @@
    "company": "CMP Development",
    "application": "NDA 213260",
    "approved_on": "2023-02-01",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-10-16",
@@ -7268,6 +7504,7 @@
    "company": "Nobelpharma",
    "application": "NDA 213478",
    "approved_on": "2022-03-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-08-13",
@@ -7296,6 +7533,7 @@
    "company": "DBV Technologies",
    "application": "BLA 125713",
    "approved_on": null,
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-08-03",
@@ -7328,6 +7566,7 @@
    "company": "Corium",
    "application": "NDA 212304",
    "approved_on": "2022-03-11",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-07-23",
@@ -7368,6 +7607,7 @@
    "company": "Heron Therapeutics",
    "application": "NDA 211988",
    "approved_on": "2021-05-12",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-04-30",
@@ -7411,6 +7651,7 @@
    "company": "Esteve Pharmaceuticals",
    "application": "NDA 213426",
    "approved_on": "2021-10-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-06-15",
@@ -7435,6 +7676,7 @@
    "company": "Althera Life Sciences",
    "application": "NDA 213072",
    "approved_on": "2021-03-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-05-26",
@@ -7463,6 +7705,7 @@
    "company": "Par Sterile Products",
    "application": "NDA 212156",
    "approved_on": "2021-06-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-05-18",
@@ -7495,6 +7738,7 @@
    "company": "B. Braun Medical",
    "application": "NDA 204957",
    "approved_on": "2021-02-18",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-09-28",
@@ -7545,6 +7789,7 @@
    "company": "IntelGenx",
    "application": "NDA 205394",
    "approved_on": "2023-04-14",
+   "program_slug": null,
    "letters": [
     {
      "date": "2014-01-31",
@@ -7603,6 +7848,7 @@
    "company": "Xellia Pharmaceuticals",
    "application": "NDA 213895",
    "approved_on": "2021-08-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-03-20",
@@ -7627,6 +7873,7 @@
    "company": "Braintree Laboratories",
    "application": "NDA 213135",
    "approved_on": "2020-11-10",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-03-13",
@@ -7651,6 +7898,7 @@
    "company": "Hikma Pharmaceuticals",
    "application": "NDA 212045",
    "approved_on": "2021-04-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-02-28",
@@ -7687,6 +7935,7 @@
    "company": "Recordati Rare Diseases",
    "application": "NDA 211302",
    "approved_on": "2020-08-19",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-01-28",
@@ -7715,6 +7964,7 @@
    "company": "Ingenus Pharmaceuticals",
    "application": "NDA 212501",
    "approved_on": "2020-07-30",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-07-18",
@@ -7750,6 +8000,7 @@
    "company": "Sarfez Pharmaceuticals",
    "application": "NDA 213218",
    "approved_on": "2021-06-14",
+   "program_slug": null,
    "letters": [
     {
      "date": "2020-01-10",
@@ -7774,6 +8025,7 @@
    "company": "Sedor Pharmaceuticals",
    "application": "NDA 210864",
    "approved_on": "2020-11-05",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-03-22",
@@ -7825,6 +8077,7 @@
    "company": "ViiV Healthcare",
    "application": "NDA 212887",
    "approved_on": "2021-01-21",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-12-19",
@@ -7849,6 +8102,7 @@
    "company": "ViiV Healthcare",
    "application": "NDA 212888",
    "approved_on": "2021-01-21",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-12-19",
@@ -7877,6 +8131,7 @@
    "company": "Takeda Pharmaceuticals",
    "application": "BLA 761133",
    "approved_on": "2023-09-27",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-12-17",
@@ -7909,6 +8164,7 @@
    "company": "Teva Pharmaceuticals",
    "application": "NDA 208574",
    "approved_on": "2020-03-13",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-06-01",
@@ -7959,6 +8215,7 @@
    "company": "Clearside Biomedical",
    "application": "NDA 211950",
    "approved_on": "2021-10-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-10-18",
@@ -7995,6 +8252,7 @@
    "company": "AuroMedics Pharma",
    "application": "NDA 210735",
    "approved_on": "2021-08-25",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-04-26",
@@ -8045,6 +8303,7 @@
    "company": "AstraZeneca",
    "application": "NDA 212122",
    "approved_on": "2020-07-23",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-09-30",
@@ -8069,6 +8328,7 @@
    "company": "Mylan",
    "application": "NDA 210605",
    "approved_on": "2020-06-11",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-05-17",
@@ -8116,6 +8376,7 @@
    "company": "Sarepta Therapeutics",
    "application": "NDA 211970",
    "approved_on": "2019-12-12",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-08-19",
@@ -8148,6 +8409,7 @@
    "company": "Bioprojet Pharma",
    "application": "NDA 211150",
    "approved_on": "2019-08-14",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-08-14",
@@ -8176,6 +8438,7 @@
    "company": "Kala Pharmaceuticals",
    "application": "NDA 210933",
    "approved_on": "2020-10-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-08-07",
@@ -8200,6 +8463,7 @@
    "company": "Bausch Health Ireland",
    "application": "NDA 211039",
    "approved_on": "2020-03-09",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-07-19",
@@ -8228,6 +8492,7 @@
    "company": "Glenmark Pharmaceuticals",
    "application": "NDA 211746",
    "approved_on": "2022-01-13",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-06-20",
@@ -8256,6 +8521,7 @@
    "company": "Chiesi",
    "application": "NDA 202049",
    "approved_on": "2020-10-30",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-03-18",
@@ -8303,6 +8569,7 @@
    "company": "Mylan Laboratories",
    "application": "NDA 206610",
    "approved_on": "2021-01-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2015-02-27",
@@ -8387,6 +8654,7 @@
    "company": "Acacia Pharma",
    "application": "NDA 209510",
    "approved_on": "2020-02-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-10-05",
@@ -8422,6 +8690,7 @@
    "company": "Evoke Pharma",
    "application": "NDA 209388",
    "approved_on": "2020-06-19",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-04-01",
@@ -8450,6 +8719,7 @@
    "company": "Proximagen",
    "application": "NDA 211321",
    "approved_on": "2019-05-17",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-03-29",
@@ -8482,6 +8752,7 @@
    "company": "Recro Pharma",
    "application": "NDA 210583",
    "approved_on": "2020-02-20",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-05-23",
@@ -8529,6 +8800,7 @@
    "company": "Sunovion Pharmaceuticals",
    "application": "NDA 210875",
    "approved_on": "2020-05-21",
+   "program_slug": null,
    "letters": [
     {
      "date": "2019-01-29",
@@ -8561,6 +8833,7 @@
    "company": "Vero Biotech",
    "application": "NDA 202860",
    "approved_on": "2019-12-20",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-06-28",
@@ -8616,6 +8889,7 @@
    "company": "Immunomedics",
    "application": "BLA 761115",
    "approved_on": "2020-04-22",
+   "program_slug": "sacituzumab-govitecan-trodelvy",
    "letters": [
     {
      "date": "2019-01-17",
@@ -8640,6 +8914,7 @@
    "company": "International Medication Systems",
    "application": "NDA 211363",
    "approved_on": "2022-08-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-12-12",
@@ -8664,6 +8939,7 @@
    "company": "Innocoll Pharmaceuticals",
    "application": "NDA 209511",
    "approved_on": "2020-08-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-11-30",
@@ -8692,6 +8968,7 @@
    "company": "Valeant Pharmaceuticals Ireland",
    "application": "NDA 210821",
    "approved_on": "2019-03-12",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-11-20",
@@ -8716,6 +8993,7 @@
    "company": "Trevena",
    "application": "NDA 210730",
    "approved_on": "2020-08-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-11-02",
@@ -8748,6 +9026,7 @@
    "company": "AB Pharmaceuticals",
    "application": "NDA 210649",
    "approved_on": "2019-03-15",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-03-13",
@@ -8783,6 +9062,7 @@
    "company": "Daiichi Sankyo",
    "application": "NDA 210895",
    "approved_on": "2019-04-03",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-08-24",
@@ -8807,6 +9087,7 @@
    "company": "Lannett Holdings",
    "application": "NDA 209575",
    "approved_on": "2020-01-10",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-07-20",
@@ -8839,6 +9120,7 @@
    "company": "Actavis",
    "application": "NDA 208419",
    "approved_on": "2020-08-21",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-09-26",
@@ -8874,6 +9156,7 @@
    "company": "Metacel Pharmaceuticals",
    "application": "NDA 208193",
    "approved_on": "2019-09-18",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-01-11",
@@ -8909,6 +9192,7 @@
    "company": "Dow Pharmaceutical Sciences",
    "application": "NDA 209354",
    "approved_on": "2019-04-25",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-06-15",
@@ -8937,6 +9221,7 @@
    "company": "Amgen",
    "application": "BLA 761073",
    "approved_on": "2019-06-13",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-05-25",
@@ -8961,6 +9246,7 @@
    "company": "Evolus",
    "application": "BLA 761085",
    "approved_on": "2019-02-01",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-05-15",
@@ -8985,6 +9271,7 @@
    "company": "Pfizer",
    "application": "BLA 761081",
    "approved_on": "2019-03-11",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-04-20",
@@ -9009,6 +9296,7 @@
    "company": "Celltrion",
    "application": "BLA 761091",
    "approved_on": "2018-12-14",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-03-30",
@@ -9037,6 +9325,7 @@
    "company": "Samsung Bioepis",
    "application": "BLA 761066",
    "approved_on": "2019-04-25",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-03-23",
@@ -9061,6 +9350,7 @@
    "company": "Clarus Therapeutics",
    "application": "NDA 206089",
    "approved_on": "2019-03-27",
+   "program_slug": null,
    "letters": [
     {
      "date": "2014-11-03",
@@ -9116,6 +9406,7 @@
    "company": "Hospira",
    "application": "NDA 210282",
    "approved_on": "2021-06-21",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-03-19",
@@ -9144,6 +9435,7 @@
    "company": "Celltrion",
    "application": "BLA 761088",
    "approved_on": "2018-11-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2018-02-28",
@@ -9176,6 +9468,7 @@
    "company": "Hospira",
    "application": "NDA 209191",
    "approved_on": "2022-05-02",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-11-03",
@@ -9211,6 +9504,7 @@
    "company": "Agile Therapeutics",
    "application": "NDA 204017",
    "approved_on": "2020-02-14",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-02-13",
@@ -9270,6 +9564,7 @@
    "company": "Teva Pharmaceuticals",
    "application": "NDA 210063",
    "approved_on": "2019-08-19",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-10-26",
@@ -9302,6 +9597,7 @@
    "company": "Antares Pharma",
    "application": "NDA 209863",
    "approved_on": "2018-09-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-10-20",
@@ -9326,6 +9622,7 @@
    "company": "AcelRx Pharmaceuticals",
    "application": "NDA 209128",
    "approved_on": "2018-11-02",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-10-11",
@@ -9354,6 +9651,7 @@
    "company": "3M Health Care",
    "application": "NDA 208288",
    "approved_on": "2018-08-08",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-05-06",
@@ -9409,6 +9707,7 @@
    "company": "Astellas Pharma",
    "application": "NDA 209529",
    "approved_on": "2020-05-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-08-28",
@@ -9437,6 +9736,7 @@
    "company": "Ironshore Pharmaceuticals & Development",
    "application": "NDA 209311",
    "approved_on": "2018-08-08",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-07-28",
@@ -9461,6 +9761,7 @@
    "company": "Amgen",
    "application": "BLA 761062",
    "approved_on": "2019-04-09",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-07-13",
@@ -9485,6 +9786,7 @@
    "company": "Ocular Therapeutix",
    "application": "NDA 208742",
    "approved_on": "2018-11-30",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-07-21",
@@ -9520,6 +9822,7 @@
    "company": "Coherus BioSciences",
    "application": "BLA 761039",
    "approved_on": "2018-11-02",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-06-09",
@@ -9548,6 +9851,7 @@
    "company": "United Therapeutics",
    "application": "NDA 208276",
    "approved_on": "2018-07-30",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-10-07",
@@ -9587,6 +9891,7 @@
    "company": "Sun Pharmaceutical Industries",
    "application": "NDA 208313",
    "approved_on": "2018-07-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2015-11-24",
@@ -9626,6 +9931,7 @@
    "company": "TherapeuticsMD",
    "application": "NDA 208564",
    "approved_on": "2018-05-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-05-05",
@@ -9650,6 +9956,7 @@
    "company": "IBSA Institut Biochimique",
    "application": "NDA 206976",
    "approved_on": "2018-12-19",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-03-24",
@@ -9686,6 +9993,7 @@
    "company": "Sun Pharma Advanced Research",
    "application": "NDA 204417",
    "approved_on": "2018-12-20",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-03-29",
@@ -9736,6 +10044,7 @@
    "company": "Amphastar Pharmaceuticals",
    "application": "NDA 208969",
    "approved_on": "2023-03-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2017-02-17",
@@ -9768,6 +10077,7 @@
    "company": "Armstrong Pharmaceuticals",
    "application": "NDA 205920",
    "approved_on": "2018-11-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2014-05-22",
@@ -9815,6 +10125,7 @@
    "company": "Sun Pharma Advanced Research",
    "application": "NDA 206185",
    "approved_on": "2018-09-12",
+   "program_slug": null,
    "letters": [
     {
      "date": "2014-11-24",
@@ -9865,6 +10176,7 @@
    "company": "Ferring Pharmaceuticals",
    "application": "NDA 201110",
    "approved_on": "2020-04-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2011-02-28",
@@ -9916,6 +10228,7 @@
    "company": "Teva Pharmaceuticals",
    "application": "NDA 208042",
    "approved_on": "2018-09-07",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-09-30",
@@ -9944,6 +10257,7 @@
    "company": "The Feinstein Institute for Medical Research",
    "application": "NDA 200655",
    "approved_on": "2019-10-10",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-10-22",
@@ -9991,6 +10305,7 @@
    "company": "Dr. Reddy’s Laboratories",
    "application": "NDA 206966",
    "approved_on": "2020-07-24",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-08-30",
@@ -10015,6 +10330,7 @@
    "company": "Sandoz",
    "application": "BLA 761045",
    "approved_on": "2019-11-04",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-06-24",
@@ -10043,6 +10359,7 @@
    "company": "Fera Pharmaceuticals",
    "application": "NDA 202408",
    "approved_on": "2019-03-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2014-03-31",
@@ -10090,6 +10407,7 @@
    "company": "Salamandra",
    "application": "NDA 208647",
    "approved_on": "2018-12-18",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-06-22",
@@ -10114,6 +10432,7 @@
    "company": "Teva Pharmaceuticals",
    "application": "NDA 208082",
    "approved_on": "2017-04-03",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-05-27",
@@ -10146,6 +10465,7 @@
    "company": "Scilex Pharmaceuticals",
    "application": "NDA 207962",
    "approved_on": "2018-02-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-05-10",
@@ -10186,6 +10506,7 @@
    "company": "Dr. Reddy’s Laboratories",
    "application": "NDA 206927",
    "approved_on": "2019-10-04",
+   "program_slug": null,
    "letters": [
     {
      "date": "2014-12-17",
@@ -10233,6 +10554,7 @@
    "company": "Evofem",
    "application": "NDA 208352",
    "approved_on": "2020-05-22",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-04-28",
@@ -10269,6 +10591,7 @@
    "company": "Camargo Pharmaceutical Services",
    "application": "NDA 208232",
    "approved_on": "2020-06-26",
+   "program_slug": null,
    "letters": [
     {
      "date": "2016-04-15",
@@ -10305,6 +10628,7 @@
    "company": "Belcher Pharmaceuticals",
    "application": "NDA 207987",
    "approved_on": "2018-06-21",
+   "program_slug": null,
    "letters": [
     {
      "date": "2015-12-09",
@@ -10337,6 +10661,7 @@
    "company": "Amgen",
    "application": "BLA 125522",
    "approved_on": "2015-08-27",
+   "program_slug": "evolocumab-repatha-fourier",
    "letters": [
     {
      "date": "2015-08-27",
@@ -10361,6 +10686,7 @@
    "company": "ELC Group",
    "application": "NDA 205054",
    "approved_on": "2018-08-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2015-05-29",
@@ -10397,6 +10723,7 @@
    "company": "Ferring Pharmaceuticals",
    "application": "NDA 022517",
    "approved_on": "2018-06-21",
+   "program_slug": null,
    "letters": [
     {
      "date": "2010-04-22",
@@ -10463,6 +10790,7 @@
    "company": "Durect",
    "application": "NDA 204803",
    "approved_on": "2021-02-01",
+   "program_slug": null,
    "letters": [
     {
      "date": "2014-02-12",
@@ -10487,6 +10815,7 @@
    "company": "NorthStar Medical Radioisotopes",
    "application": "NDA 202158",
    "approved_on": "2018-02-08",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-11-04",
@@ -10519,6 +10848,7 @@
    "company": "Delcath Systems",
    "application": "NDA 201848",
    "approved_on": "2023-08-14",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-09-12",
@@ -10559,6 +10889,7 @@
    "company": "Merck",
    "application": "NDA 204569",
    "approved_on": "2014-08-13",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-06-28",
@@ -10587,6 +10918,7 @@
    "company": "AVEO Pharmaceuticals",
    "application": "NDA 204408",
    "approved_on": "2021-03-10",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-06-06",
@@ -10619,6 +10951,7 @@
    "company": "Roxane Laboratories",
    "application": "NDA 203856",
    "approved_on": "2013-09-16",
+   "program_slug": null,
    "letters": [
     {
      "date": "2013-05-03",
@@ -10643,6 +10976,7 @@
    "company": "Otsuka Pharmaceutical",
    "application": "NDA 202971",
    "approved_on": "2013-02-28",
+   "program_slug": null,
    "letters": [
     {
      "date": "2012-07-26",
@@ -10667,6 +11001,7 @@
    "company": "Chelsea Therapeutics",
    "application": "NDA 203202",
    "approved_on": "2014-02-18",
+   "program_slug": null,
    "letters": [
     {
      "date": "2012-03-28",
@@ -10703,6 +11038,7 @@
    "company": "Bristol-Myers Squibb",
    "application": "NDA 202293",
    "approved_on": "2014-01-08",
+   "program_slug": "dapagliflozin-farxiga",
    "letters": [
     {
      "date": "2012-01-17",
@@ -10731,6 +11067,7 @@
    "company": "EMD Serono",
    "application": "NDA 022561",
    "approved_on": "2019-03-29",
+   "program_slug": "cladribine-mavenclad-clarity",
    "letters": [
     {
      "date": "2011-02-28",
@@ -10763,6 +11100,7 @@
    "company": "Cadence Pharmaceuticals",
    "application": "NDA 022450",
    "approved_on": "2010-11-02",
+   "program_slug": null,
    "letters": [
     {
      "date": "2010-02-10",
@@ -10787,6 +11125,7 @@
    "company": "King Pharmaceuticals",
    "application": "NDA 022377",
    "approved_on": "2010-06-29",
+   "program_slug": null,
    "letters": [
     {
      "date": "2009-05-15",
