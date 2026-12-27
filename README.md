@@ -4,6 +4,7 @@ When the FDA cannot approve a drug, it sends the company a complete response let
 
 - **Spreadsheet, one row per reason:** [`data/fda-complete-response-letters.csv`](data/fda-complete-response-letters.csv)
 - **JSON, one entry per application:** [`data/fda-complete-response-letters.json`](data/fda-complete-response-letters.json), or live at `https://newscience.ac/api/v1/fda-refusals`
+- **One year on one page:** every drug the FDA refused in [2026](https://github.com/founden-bot/fda-complete-response-letters/releases/tag/2026) and in [2025](https://github.com/founden-bot/fda-complete-response-letters/releases/tag/2025), with its main sentence
 - **On the web:** [newscience.ac/complete-response-letters](https://newscience.ac/complete-response-letters), with a page per drug
 - **To cite it:** [doi.org/10.5281/zenodo.25664299](https://doi.org/10.5281/zenodo.25664299)
 - **AI agents:** an MCP server with this one tool, no key needed: `https://newscience.ac/api/mcp/fda-letters`
