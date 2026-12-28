@@ -11,7 +11,7 @@ When the FDA cannot approve a drug, it sends the company a complete response let
 - **What the FDA decides next:** [founden-bot/pdufa-calendar](https://github.com/founden-bot/pdufa-calendar)
 
 <!-- letters:start -->
-**454 letters about 339 applications.** 241 of the applications were approved later. The FDA last added letters on Dec 18, 2026.
+**454 letters about 339 applications.** 242 of the applications were approved later. The FDA last added letters on Dec 18, 2026.
 
 | What stood in the way | Applications |
 |---|---:|
@@ -61,7 +61,7 @@ When the FDA cannot approve a drug, it sends the company a complete response let
 | Apr 23, 2026 | [Exummant (nimodipine)](https://newscience.ac/complete-response-letters/exummant-nimodipine) | Grace Therapeutics | a factory inspection | not approved so far |
 | Apr 22, 2026 | [trenibotulinumtoxinE (AGN-151586)](https://newscience.ac/complete-response-letters/trenibotulinumtoxine-agn-151586) | AbbVie | a factory inspection | not approved so far |
 | Apr 10, 2026 | [zirconium Zr 89 girentuximab (TLX250)](https://newscience.ac/complete-response-letters/zirconium-zr-89-girentuximab-tlx250) | Telix Pharmaceuticals | not shown to match an earlier drug or dose; a factory inspection | not approved so far |
-| Apr 10, 2026 | [vusolimogene oderparepvec](https://newscience.ac/complete-response-letters/vusolimogene-oderparepvec) | Replimune | not shown to work well enough; how a trial was run | not approved so far |
+| Apr 10, 2026 | [Tudriqev (vusolimogene oderparepvec)](https://newscience.ac/complete-response-letters/vusolimogene-oderparepvec) | Replimune | not shown to work well enough; how a trial was run | approved Aug 6, 2026 |
 | Mar 16, 2026 | [reproxalap](https://newscience.ac/complete-response-letters/reproxalap) | Aldeyra Therapeutics | not shown to work well enough; how a trial was run | not approved so far |
 | Mar 5, 2026 | [valacyclovir](https://newscience.ac/complete-response-letters/valacyclovir) | Rosemont Pharmaceuticals Holdings | a factory inspection | not approved so far |
 | Feb 27, 2026 | [follitropin delta (FE 999049)](https://newscience.ac/complete-response-letters/follitropin-delta-fe-999049) | Ferring Pharmaceuticals | a factory inspection | not approved so far |
