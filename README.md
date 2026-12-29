@@ -2,6 +2,7 @@
 
 When the FDA cannot approve a drug, it sends the company a complete response letter (CRL). The FDA publishes these letters as open data, without the drug's name or the reasons. This dataset adds both: each application with its drug, its company, what stood in the way in the FDA's own sentences, whether another trial was asked for, and what was approved later.
 
+- **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
 - **Spreadsheet, one row per reason:** [`data/fda-complete-response-letters.csv`](data/fda-complete-response-letters.csv)
 - **JSON, one entry per application:** [`data/fda-complete-response-letters.json`](data/fda-complete-response-letters.json), or live at `https://newscience.ac/api/v1/fda-refusals`
 - **One year on one page:** every drug the FDA refused in [2026](https://github.com/founden-bot/fda-complete-response-letters/releases/tag/2026) and in [2025](https://github.com/founden-bot/fda-complete-response-letters/releases/tag/2025), with its main sentence
